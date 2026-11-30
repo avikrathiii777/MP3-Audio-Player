@@ -1,0 +1,32 @@
+# KiCad local workspace & cache (changes per user/session)
+*.kicad_prl
+fp-info-cache
+
+# Lock files & autosaves (created while files are open)
+*.lck
+_autosave-*
+\#auto_saved_files\#
+
+# KiCad automatic backups & local history
+*-backups/
+.history/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+*-bak*
+*.000
+*~
+~*
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+
+# Exported netlists, autorouter, and simulation files
+*.net
+*.dsn
+*.ses
+*.cmp
+*.out
+*.log
