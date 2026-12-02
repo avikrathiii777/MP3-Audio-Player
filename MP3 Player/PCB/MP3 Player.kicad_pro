@@ -63,14 +63,19 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.25,
           "thermal_relief_spoke_width": 0.25
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "items_not_allowed|107875000|95995000|4f58cb82-b9bc-4efe-acec-a4266e35f618|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -553,7 +558,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "Gerber/",
+      "plot": "../Production/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -677,7 +682,7 @@
         "uuid": "34338c7c-5cbd-4ffd-a053-cc0e738073f6"
       }
     ],
-    "used_designators": "Next1,U1-3,Play1,#PWR1-24,R1-5,#FLG1-5,J1-4,volDown1,C1-4,SW1-5,Pause1,Previous1,volUp1",
+    "used_designators": "Next1,U1-3,Play1,#PWR1-29,R1-5,#FLG1-5,J1-4,volDown1,C1-9,SW1-5,Pause1,Previous1,volUp1",
     "variants": []
   },
   "sheets": [
