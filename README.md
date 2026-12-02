@@ -1,32 +1,32 @@
 # ESP32 Bluetooth MP3 Player
 
 This is a pocket-sized Bluetooth MP3 player that stands on its own. It is built around a custom **ESP32-WROOM-32E** PCB and a custom two-piece **3D-printed resin enclosure**. The player reads `.mp3` tracks from a MicroSD card. It decodes stereo audio in time. Then it sends the sound wirelessly through Bluetooth A2DP to headphones (**JBL Tune 770NC**). You control playback and volume with buttons. Anyways I haven't built it as of yet. Here are a the images of the PCB and the schematic with a 3D view from KiCad-
-<img width="937" height="838" alt="image" src="https://github.com/user-attachments/assets/22b06971-eb70-452e-8b03-1a285e6df7a0" />  <img width="1136" height="763" alt="image" src="https://github.com/user-attachments/assets/2e49cb6d-9ce2-42e0-8f71-246e6fac5dd1" />
-<img width="882" height="535" alt="image" src="https://github.com/user-attachments/assets/f8bcaef7-cf27-4b9b-b4a2-4b8815a2aa7d" />
-
-
+<img width="725" height="606" alt="image" src="https://github.com/user-attachments/assets/c8702c9d-3b41-4b43-89da-563fffc682d8" />
+<img width="1151" height="800" alt="image" src="https://github.com/user-attachments/assets/fba39f35-753b-4781-ab65-9f690b1519da" />
+<img width="874" height="583" alt="image" src="https://github.com/user-attachments/assets/79b6f4d7-1155-4430-bde0-195237b2f811" />
+<img width="761" height="537" alt="image" src="https://github.com/user-attachments/assets/d0726551-fad3-4440-aadf-d959e40a4c73" />
 
 ---
 
-## Features & Hardware Architecture
+## Features
 
-* **Microcontroller & Bluetooth Audio:** The `ESP32-WROOM-32E` streams audio over Bluetooth Classic (`A2DP Source`).
+* **Microcontroller & Bluetooth Audio:** The `ESP32-WROOM-32E` streams audio over Bluetooth.
 
-* **Storage:** A push-pull MicroSD card slot (`Hirose DM3D-SF`) is wired over hardware `VSPI`.
+* **Storage:** A MicroSD card slot is is used to store the MicroSD which has all the Mp3 files that you want.
 
 * **Power & USB-C Charging:**
 
-* The `USB-C` receptacle (`, 16-pin) uses `5.1kΩ` `CC1`/`CC2` resistors so it works with standard 5V USB-C chargers.
+* The `USB-C` receptacle uses capacitors and resistors so it works with standard 5V USB-C chargers.
 
-* A `TP4056` linear Li-Ion charger IC is set for `1A` charging (``PROG` resistor).
+* A `TP4056` linear Li-Ion charger IC is set for charging the battery.
 
 * An `AP2112K-3.3` `600mA` low-dropout voltage regulator gives 3.3V` power from a `3.7V` LiPo battery.
 
-* A physical `SPDT` slide switch (`SW2`) cuts the power at the hardware level.
+* A physical `SPDT` slide switch is the main startup button.
 
 * **Physical Controls:** There are 6 push buttons (`Play`, `Pause`, `Next`, `Previous`, `Volume Up`, `Volume Down`). There is also a BOOT` button (`SW1`) and a 4-pin UART programming header (`J3`).
 
-* **Custom 2-Piece Enclosure:** I designed it in FreeCAD with cutouts for USB-C, MicroSD, the slide switch and all 6 buttons. The ESP32 PCB antenna stays clear under resin.
+* **Custom 2-Piece Enclosure:** I designed it in FreeCAD with cutouts for USB-C, MicroSD, the slide switch and all 6 buttons.
 
 ---
 
